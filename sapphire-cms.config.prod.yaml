@@ -11,6 +11,9 @@ config:
     - module: aot
       config:
         dist: sapphire-functions/lib
+        formats:
+          - cjs
+        minify: false
 
     - module: firebase
       config:

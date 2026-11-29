@@ -60,7 +60,7 @@
     "ng": "ng",
     "start": "ng serve",
     "build": "ng build",
-    "link": "yalc link @sapphire-cms/core @sapphire-cms/node @sapphire-cms/cli @sapphire-cms/codegen @sapphire-cms/rest @sapphire-cms/manager-ui @sapphire-cms/github @sapphire-cms/aot @sapphire-cms/simple-auth @sapphire-cms/firebase @sapphire-cms/cloudinary",
+    "link": "yalc link @sapphire-cms/core @sapphire-cms/node @sapphire-cms/cli @sapphire-cms/codegen @sapphire-cms/rest @sapphire-cms/manager-ui @sapphire-cms/github @sapphire-cms/aot @sapphire-cms/simple-auth @sapphire-cms/firebase @sapphire-cms/cloudinary @sapphire-cms/preset-blog",
     "watch": "ng build --watch --configuration development",
     "test": "ng test",
     "serve:ssr:sapphire-cms.io": "node dist/sapphire-cms.io/server/server.mjs",
