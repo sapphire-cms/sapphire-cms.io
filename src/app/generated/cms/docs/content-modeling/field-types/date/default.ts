@@ -1,0 +1,3 @@
+import { Docs } from "../../../docs.types";
+
+export const date_default: Docs = {"title":"Date Type","precedent":"docs/content-modeling/field-types/url:default","next":"docs/content-modeling/field-types/time:default","content":"The `date` type represents a calendar date without time or timezone information. \nIt accepts dates in the **YYYY-MM-DD** format (ISO 8601), for example, `2026-11-23`.\n\nThe supplied value must represent a valid calendar date, taking into account the number of days in each month and leap years.\n\nExample of a date field definition:\n\n```yaml\nfields:\n  - name: publication-date\n    label: Publication Date\n    type: date\n```\n\nThe date type is indexable and supports chronological sorting and filtering."};
