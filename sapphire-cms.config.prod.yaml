@@ -1,7 +1,6 @@
 profile: prod
 extends: ./sapphire-cms.config.base.yaml
 config:
-  debug: true
   modules:
     - module: simple-auth
       config:
@@ -19,6 +18,7 @@ config:
       config:
         #        emulator-host: 127.0.0.1:8080
         database-id: sapphire-cms
+        memory: 512MiB
 
 layers:
   persistence: "@firebase"

@@ -53,6 +53,7 @@
     "karma-jasmine": "~5.1.0",
     "karma-jasmine-html-reporter": "~2.1.0",
     "luxon": "^3.6.1",
+    "opener": "^1.5.2",
     "typescript": "~5.4.2",
     "yalc": "^1.0.0-pre.53"
   },
@@ -67,6 +68,8 @@
     "sitemap:gen": "tsx src/sitemap.ts",
     "copy:manager-ui": "cpy \"node_modules/@sapphire-cms/manager-ui/dist/sapphire-manager-ui/browser/**\" dist/sapphire/manager-ui --cwd=.",
     "cms:start": "scms start",
-    "cms:build": "scms build -P prod"
+    "cms:build": "scms build -P prod",
+    "cms:manager": "opener http://0.0.0.0:4747/manager-ui",
+    "cms:deploy": "firebase deploy --only functions:sapphire && firebase deploy --only hosting:cms"
   }
 }
