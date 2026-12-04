@@ -32,6 +32,7 @@ import text_default from "./content-modeling/field-types/text";
 import url_default from "./content-modeling/field-types/url";
 import date_default from "./content-modeling/field-types/date";
 import time_default from "./content-modeling/field-types/time";
+import dateTime_default from "./content-modeling/field-types/date-time";
 
 export * from "./integrations/cloudinary";
 export * from "./authentication/username-password";
@@ -67,6 +68,7 @@ export * from "./content-modeling/field-types/text";
 export * from "./content-modeling/field-types/url";
 export * from "./content-modeling/field-types/date";
 export * from "./content-modeling/field-types/time";
+export * from "./content-modeling/field-types/date-time";
 
 export const docs = {
         "integrations": {
@@ -131,6 +133,9 @@ export const docs = {
                 },
                 "time": {
                     "default": time_default,
+                },
+                "date-time": {
+                    "default": dateTime_default,
                 },
             },
             "field-validators": {
