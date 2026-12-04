@@ -30,6 +30,7 @@ import renderingPipelines_default from "./usage/rendering-pipelines";
 import contentSchemas_default from "./usage/content-schemas";
 import text_default from "./content-modeling/field-types/text";
 import url_default from "./content-modeling/field-types/url";
+import date_default from "./content-modeling/field-types/date";
 
 export * from "./integrations/cloudinary";
 export * from "./authentication/username-password";
@@ -63,6 +64,7 @@ export * from "./usage/rendering-pipelines";
 export * from "./usage/content-schemas";
 export * from "./content-modeling/field-types/text";
 export * from "./content-modeling/field-types/url";
+export * from "./content-modeling/field-types/date";
 
 export const docs = {
         "integrations": {
@@ -121,6 +123,9 @@ export const docs = {
                 },
                 "url": {
                     "default": url_default,
+                },
+                "date": {
+                    "default": date_default,
                 },
             },
             "field-validators": {
